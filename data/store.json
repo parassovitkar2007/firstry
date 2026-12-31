@@ -1,0 +1,678 @@
+{
+  "version": 1,
+  "categories": [
+    "Hot Coffee",
+    "Cold Coffee",
+    "Specialty Coffee",
+    "Tea",
+    "Smoothies",
+    "Bakery",
+    "Desserts",
+    "Snacks"
+  ],
+  "products": [
+    {
+      "id": "prod-velvet-cappuccino",
+      "name": "Velvet Cappuccino",
+      "slug": "velvet-cappuccino",
+      "category": "Hot Coffee",
+      "shortDescription": "Double espresso crowned with micro-foamed milk and crisp rosetta art.",
+      "description": "Pulled from our signature medium-dark Arabica house blend sourced from Chikmagalur estates, balanced with silky steamed milk for notes of toasted hazelnut and dark chocolate.",
+      "price": 220,
+      "imageUrl": "/src/assets/images/product_hot_latte_1798692924533.jpg",
+      "available": true,
+      "featured": true,
+      "bestSeller": true,
+      "popularScore": 98,
+      "tastingNotes": "Toasted hazelnut, dark cocoa, velvet crema",
+      "origin": "Chikmagalur, Karnataka",
+      "prepTimeMins": 8,
+      "applicableOptions": {
+        "size": true,
+        "temperature": false,
+        "milk": true,
+        "sugar": true,
+        "extraShots": true,
+        "toppings": true
+      },
+      "createdAt": "2026-12-31T07:29:31.521Z",
+      "updatedAt": "2026-12-31T07:29:31.521Z"
+    },
+    {
+      "id": "prod-caramel-macchiato",
+      "name": "Salted Caramel Macchiato",
+      "slug": "salted-caramel-macchiato",
+      "category": "Hot Coffee",
+      "shortDescription": "Espresso poured over steamed milk with house-made salted caramel.",
+      "description": "Velvety steamed milk layered with Madagascar vanilla syrup, rich double espresso, and a finishing ribbon of our slow-simmered sea salt caramel sauce.",
+      "price": 265,
+      "imageUrl": "/src/assets/images/product_hot_latte_1798692924533.jpg",
+      "available": true,
+      "featured": false,
+      "bestSeller": true,
+      "popularScore": 92,
+      "tastingNotes": "Burnt caramel, sea salt, sweet cream",
+      "origin": "House Signature Blend",
+      "prepTimeMins": 9,
+      "applicableOptions": {
+        "size": true,
+        "temperature": true,
+        "milk": true,
+        "sugar": true,
+        "extraShots": true,
+        "toppings": true
+      },
+      "createdAt": "2026-12-31T07:29:31.521Z",
+      "updatedAt": "2026-12-31T07:29:31.521Z"
+    },
+    {
+      "id": "prod-flat-white",
+      "name": "Artisan Flat White",
+      "slug": "artisan-flat-white",
+      "category": "Hot Coffee",
+      "shortDescription": "Ristretto shots folded into glossy, thin microfoam.",
+      "description": "A refined coffee-forward classic brewed with twin ristretto shots for concentrated sweetness and velvety, seamless texture.",
+      "price": 235,
+      "imageUrl": "/src/assets/images/product_hot_latte_1798692924533.jpg",
+      "available": true,
+      "featured": false,
+      "bestSeller": false,
+      "popularScore": 84,
+      "tastingNotes": "Roasted almond, milk chocolate, lingering warmth",
+      "origin": "Coorg High Altitude",
+      "prepTimeMins": 7,
+      "applicableOptions": {
+        "size": true,
+        "temperature": false,
+        "milk": true,
+        "sugar": true,
+        "extraShots": true,
+        "toppings": true
+      },
+      "createdAt": "2026-12-31T07:29:31.521Z",
+      "updatedAt": "2026-12-31T07:29:31.521Z"
+    },
+    {
+      "id": "prod-iced-vanilla-latte",
+      "name": "Cascading Iced Latte",
+      "slug": "cascading-iced-latte",
+      "category": "Cold Coffee",
+      "shortDescription": "Slow-chilled espresso marbled through cold milk over crystal ice.",
+      "description": "Crafted over hand-cut clear ice cubes with our bold espresso roast, cold creamy milk, and optional Madagascar vanilla bean reduction.",
+      "price": 255,
+      "imageUrl": "/src/assets/images/product_cold_brew_1798692926117.jpg",
+      "available": true,
+      "featured": true,
+      "bestSeller": true,
+      "popularScore": 96,
+      "tastingNotes": "Silky cream, caramelised espresso, crisp finish",
+      "origin": "House Signature Blend",
+      "prepTimeMins": 6,
+      "applicableOptions": {
+        "size": true,
+        "temperature": false,
+        "milk": true,
+        "sugar": true,
+        "extraShots": true,
+        "toppings": true
+      },
+      "createdAt": "2026-12-31T07:29:31.521Z",
+      "updatedAt": "2026-12-31T07:29:31.521Z"
+    },
+    {
+      "id": "prod-signature-cold-brew",
+      "name": "18-Hour Barrel Cold Brew",
+      "slug": "18-hour-barrel-cold-brew",
+      "category": "Cold Coffee",
+      "shortDescription": "Steeped slow in cold filtered water for smooth, low-acid clarity.",
+      "description": "Coarse-ground washed Arabica immersed for eighteen hours for a remarkably smooth, dark-chocolate body with gentle citrus aromatics.",
+      "price": 240,
+      "imageUrl": "/src/assets/images/product_cold_brew_1798692926117.jpg",
+      "available": true,
+      "featured": false,
+      "bestSeller": true,
+      "popularScore": 90,
+      "tastingNotes": "Cacao nibs, sweet orange peel, molasses",
+      "origin": "Bababudangiri Estate",
+      "prepTimeMins": 4,
+      "applicableOptions": {
+        "size": true,
+        "temperature": false,
+        "milk": true,
+        "sugar": true,
+        "extraShots": false,
+        "toppings": false
+      },
+      "createdAt": "2026-12-31T07:29:31.521Z",
+      "updatedAt": "2026-12-31T07:29:31.521Z"
+    },
+    {
+      "id": "prod-ethiopian-pour-over",
+      "name": "Single-Origin V60 Pour Over",
+      "slug": "single-origin-v60-pour-over",
+      "category": "Specialty Coffee",
+      "shortDescription": "Hand-poured light roast served in a borosilicate carafe.",
+      "description": "Micro-lot seasonal beans hand-poured in slow concentric spirals to unlock bright floral aromas, stone-fruit sweetness, and tea-like clarity.",
+      "price": 295,
+      "imageUrl": "/src/assets/images/product_pour_over_1798692926579.jpg",
+      "available": true,
+      "featured": true,
+      "bestSeller": true,
+      "popularScore": 95,
+      "tastingNotes": "Jasmine blossom, bergamot, honeyed peach",
+      "origin": "Ratnagiri Estate Micro-Lot",
+      "prepTimeMins": 12,
+      "applicableOptions": {
+        "size": true,
+        "temperature": true,
+        "milk": false,
+        "sugar": true,
+        "extraShots": false,
+        "toppings": false
+      },
+      "createdAt": "2026-12-31T07:29:31.521Z",
+      "updatedAt": "2026-12-31T07:29:31.521Z"
+    },
+    {
+      "id": "prod-chemex-reserve",
+      "name": "Reserve Estate Filter Carafe",
+      "slug": "reserve-estate-filter-carafe",
+      "category": "Specialty Coffee",
+      "shortDescription": "Medium-light roast brewed for layered complexity and clean finish.",
+      "description": "Our head roaster’s weekly selection, extracted cleanly at 93°C to highlight terroir, natural sweetness, and vibrant berry acidity.",
+      "price": 340,
+      "imageUrl": "/src/assets/images/product_pour_over_1798692926579.jpg",
+      "available": true,
+      "featured": true,
+      "bestSeller": false,
+      "popularScore": 87,
+      "tastingNotes": "Wild plum, brown sugar, toasted pecan",
+      "origin": "Araku Valley Reserve",
+      "prepTimeMins": 12,
+      "applicableOptions": {
+        "size": true,
+        "temperature": true,
+        "milk": false,
+        "sugar": true,
+        "extraShots": false,
+        "toppings": false
+      },
+      "createdAt": "2026-12-31T07:29:31.521Z",
+      "updatedAt": "2026-12-31T07:29:31.521Z"
+    },
+    {
+      "id": "prod-masala-chai",
+      "name": "Spiced Estate Masala Chai",
+      "slug": "spiced-estate-masala-chai",
+      "category": "Tea",
+      "shortDescription": "Assam CTC simmered with fresh cardamom, star anise, and ginger.",
+      "description": "Second-flush Assam leaves slow-simmered with crushed green cardamom pods, Ceylon cinnamon, star anise, and organic jaggery.",
+      "price": 165,
+      "imageUrl": "/src/assets/images/product_tea_matcha_1798692924980.jpg",
+      "available": true,
+      "featured": false,
+      "bestSeller": true,
+      "popularScore": 91,
+      "tastingNotes": "Warm cardamom, fresh ginger, malty Assam",
+      "origin": "Upper Assam",
+      "prepTimeMins": 8,
+      "applicableOptions": {
+        "size": true,
+        "temperature": true,
+        "milk": true,
+        "sugar": true,
+        "extraShots": false,
+        "toppings": true
+      },
+      "createdAt": "2026-12-31T07:29:31.521Z",
+      "updatedAt": "2026-12-31T07:29:31.521Z"
+    },
+    {
+      "id": "prod-ceremonial-matcha",
+      "name": "Ceremonial Matcha Latte",
+      "slug": "ceremonial-matcha-latte",
+      "category": "Tea",
+      "shortDescription": "Stone-ground first-harvest Uji matcha whisked with silky milk.",
+      "description": "Vibrant, shade-grown Japanese matcha hand-whisked with bamboo chasen until frothy and layered over your choice of cold or steamed milk.",
+      "price": 290,
+      "imageUrl": "/src/assets/images/product_tea_matcha_1798692924980.jpg",
+      "available": true,
+      "featured": true,
+      "bestSeller": false,
+      "popularScore": 89,
+      "tastingNotes": "Sweet umami, fresh green tea, creamy finish",
+      "origin": "Uji, Kyoto",
+      "prepTimeMins": 7,
+      "applicableOptions": {
+        "size": true,
+        "temperature": true,
+        "milk": true,
+        "sugar": true,
+        "extraShots": false,
+        "toppings": true
+      },
+      "createdAt": "2026-12-31T07:29:31.521Z",
+      "updatedAt": "2026-12-31T07:29:31.521Z"
+    },
+    {
+      "id": "prod-espresso-banana-smoothie",
+      "name": "Espresso & Cacao Smoothie",
+      "slug": "espresso-cacao-smoothie",
+      "category": "Smoothies",
+      "shortDescription": "Chilled espresso blended with banana, raw cacao, and roasted almonds.",
+      "description": "An energizing, naturally sweetened blend pairing ripe bananas, single-origin cold espresso, Dutch cacao, and a hint of Ceylon cinnamon.",
+      "price": 275,
+      "imageUrl": "/src/assets/images/product_cold_brew_1798692926117.jpg",
+      "available": true,
+      "featured": false,
+      "bestSeller": false,
+      "popularScore": 80,
+      "tastingNotes": "Rich cacao, velvety banana, subtle espresso",
+      "prepTimeMins": 6,
+      "applicableOptions": {
+        "size": true,
+        "temperature": false,
+        "milk": true,
+        "sugar": true,
+        "extraShots": false,
+        "toppings": true
+      },
+      "createdAt": "2026-12-31T07:29:31.521Z",
+      "updatedAt": "2026-12-31T07:29:31.521Z"
+    },
+    {
+      "id": "prod-matcha-mint-smoothie",
+      "name": "Green Matcha & Mint Cooler",
+      "slug": "green-matcha-mint-cooler",
+      "category": "Smoothies",
+      "shortDescription": "Creamy iced matcha blended with garden mint and honey.",
+      "description": "Refreshing and antioxidant-rich, balancing earthy ceremonial matcha with chilled milk, crushed mint leaves, and delicate wildflower honey.",
+      "price": 285,
+      "imageUrl": "/src/assets/images/product_tea_matcha_1798692924980.jpg",
+      "available": true,
+      "featured": false,
+      "bestSeller": false,
+      "popularScore": 78,
+      "tastingNotes": "Crisp mint, earthy matcha, light honey",
+      "prepTimeMins": 6,
+      "applicableOptions": {
+        "size": true,
+        "temperature": false,
+        "milk": true,
+        "sugar": true,
+        "extraShots": false,
+        "toppings": true
+      },
+      "createdAt": "2026-12-31T07:29:31.521Z",
+      "updatedAt": "2026-12-31T07:29:31.521Z"
+    },
+    {
+      "id": "prod-butter-croissant",
+      "name": "French Butter Croissant",
+      "slug": "french-butter-croissant",
+      "category": "Bakery",
+      "shortDescription": "27-layer laminated sourdough pastry baked golden each morning.",
+      "description": "Fermented for 48 hours using cultured Normandy-style butter, yielding a crisp honeycombed shatter outside and tender buttery layers within.",
+      "price": 185,
+      "imageUrl": "/src/assets/images/product_bakery_croissant_1798692926935.jpg",
+      "available": true,
+      "featured": true,
+      "bestSeller": true,
+      "popularScore": 94,
+      "tastingNotes": "Cultured butter, toasted crust, airy crumb",
+      "prepTimeMins": 5,
+      "applicableOptions": {
+        "size": false,
+        "temperature": false,
+        "milk": false,
+        "sugar": false,
+        "extraShots": false,
+        "toppings": false
+      },
+      "createdAt": "2026-12-31T07:29:31.521Z",
+      "updatedAt": "2026-12-31T07:29:31.521Z"
+    },
+    {
+      "id": "prod-almond-pain-au-chocolat",
+      "name": "Dark Chocolate Viennoiserie",
+      "slug": "dark-chocolate-viennoiserie",
+      "category": "Bakery",
+      "shortDescription": "Flaky croissant dough wrapped around 70% dark chocolate batons.",
+      "description": "Baked fresh every three hours with single-origin dark chocolate rods tucked inside crisp laminated butter pastry.",
+      "price": 215,
+      "imageUrl": "/src/assets/images/product_bakery_croissant_1798692926935.jpg",
+      "available": true,
+      "featured": false,
+      "bestSeller": false,
+      "popularScore": 86,
+      "prepTimeMins": 5,
+      "applicableOptions": {
+        "size": false,
+        "temperature": false,
+        "milk": false,
+        "sugar": false,
+        "extraShots": false,
+        "toppings": false
+      },
+      "createdAt": "2026-12-31T07:29:31.521Z",
+      "updatedAt": "2026-12-31T07:29:31.521Z"
+    },
+    {
+      "id": "prod-chocolate-ganache-tart",
+      "name": "Salted Dark Ganache Tart",
+      "slug": "salted-dark-ganache-tart",
+      "category": "Desserts",
+      "shortDescription": "Silky 70% couverture ganache in a crisp cocoa pâte sucrée shell.",
+      "description": "Finished with a dusting of Dutch cocoa and flaky Maldon sea salt — crafted specifically to pair with a double espresso or V60 pour-over.",
+      "price": 295,
+      "imageUrl": "/src/assets/images/product_bakery_croissant_1798692926935.jpg",
+      "available": true,
+      "featured": true,
+      "bestSeller": true,
+      "popularScore": 93,
+      "tastingNotes": "Bittersweet cocoa, flaky salt, buttery tart shell",
+      "prepTimeMins": 4,
+      "applicableOptions": {
+        "size": false,
+        "temperature": false,
+        "milk": false,
+        "sugar": false,
+        "extraShots": false,
+        "toppings": false
+      },
+      "createdAt": "2026-12-31T07:29:31.521Z",
+      "updatedAt": "2026-12-31T07:29:31.521Z"
+    },
+    {
+      "id": "prod-espresso-tiramisu",
+      "name": "Classic Espresso Tiramisu",
+      "slug": "classic-espresso-tiramisu",
+      "category": "Desserts",
+      "shortDescription": "House-baked savoiardi soaked in fresh espresso under mascarpone cream.",
+      "description": "Made daily without shortcuts: airy whipped mascarpone layered with coffee-soaked ladyfingers and finished with dark cocoa.",
+      "price": 325,
+      "imageUrl": "/src/assets/images/product_bakery_croissant_1798692926935.jpg",
+      "available": false,
+      "featured": false,
+      "bestSeller": false,
+      "popularScore": 88,
+      "prepTimeMins": 4,
+      "applicableOptions": {
+        "size": false,
+        "temperature": false,
+        "milk": false,
+        "sugar": false,
+        "extraShots": false,
+        "toppings": false
+      },
+      "createdAt": "2026-12-31T07:29:31.521Z",
+      "updatedAt": "2026-12-31T07:29:31.521Z"
+    },
+    {
+      "id": "prod-truffle-sourdough-toast",
+      "name": "Roasted Garlic & Herb Tartine",
+      "slug": "roasted-garlic-herb-tartine",
+      "category": "Snacks",
+      "shortDescription": "Toasted country sourdough topped with whipped ricotta and roasted herbs.",
+      "description": "Thick-cut naturally leavened sourdough griddled in olive oil, layered with herb-whipped ricotta, charred cherry tomatoes, and cracked black pepper.",
+      "price": 260,
+      "imageUrl": "/src/assets/images/product_bakery_croissant_1798692926935.jpg",
+      "available": true,
+      "featured": false,
+      "bestSeller": false,
+      "popularScore": 82,
+      "prepTimeMins": 10,
+      "applicableOptions": {
+        "size": false,
+        "temperature": false,
+        "milk": false,
+        "sugar": false,
+        "extraShots": false,
+        "toppings": false
+      },
+      "createdAt": "2026-12-31T07:29:31.521Z",
+      "updatedAt": "2026-12-31T07:29:31.521Z"
+    }
+  ],
+  "coupons": [
+    {
+      "id": "cpn-brew10",
+      "code": "BREW10",
+      "description": "10% off orders above ₹400",
+      "type": "percentage",
+      "value": 10,
+      "minOrderValue": 400,
+      "maxDiscount": 200,
+      "expiresAt": "2027-12-31",
+      "active": true,
+      "usageCount": 0,
+      "createdAt": "2026-12-31T07:29:31.521Z"
+    },
+    {
+      "id": "cpn-firstcup",
+      "code": "FIRSTCUP",
+      "description": "₹80 off your first order above ₹300",
+      "type": "fixed",
+      "value": 80,
+      "minOrderValue": 300,
+      "expiresAt": "2027-12-31",
+      "active": true,
+      "usageCount": 0,
+      "createdAt": "2026-12-31T07:29:31.521Z"
+    },
+    {
+      "id": "cpn-roast50",
+      "code": "ROAST50",
+      "description": "Flat ₹50 off coffee & bakery combos above ₹250",
+      "type": "fixed",
+      "value": 50,
+      "minOrderValue": 250,
+      "expiresAt": "2027-12-31",
+      "active": true,
+      "usageCount": 0,
+      "createdAt": "2026-12-31T07:29:31.521Z"
+    }
+  ],
+  "orders": [
+    {
+      "id": "BB-261231-97BA",
+      "idempotencyKey": "chk-1798702310474-yes6g8k4",
+      "customer": {
+        "name": "wtfhhhhhhhhhhhhhcsfd",
+        "phone": "895748675",
+        "email": "parassovitkar2007@gmail.com"
+      },
+      "orderType": "delivery",
+      "deliveryAddress": {
+        "line1": "w",
+        "landmark": "w",
+        "city": "Mumbai",
+        "postalCode": "w"
+      },
+      "preferredTime": "As soon as possible (20–30 mins)",
+      "specialInstructions": "w",
+      "items": [
+        {
+          "productId": "prod-velvet-cappuccino",
+          "name": "Velvet Cappuccino",
+          "category": "Hot Coffee",
+          "imageUrl": "/src/assets/images/product_hot_latte_1798692924533.jpg",
+          "quantity": 1,
+          "unitPrice": 435,
+          "lineTotal": 435,
+          "customization": {
+            "size": "Large",
+            "milk": "Oat Milk",
+            "sugar": "Regular",
+            "extraShots": 1,
+            "toppings": [
+              "caramel-drizzle"
+            ]
+          },
+          "customizationSummary": "Large · Oat Milk · Regular · +1 Shot · Caramel Drizzle"
+        }
+      ],
+      "pricing": {
+        "subtotal": 435,
+        "taxRate": 5,
+        "taxAmount": 22,
+        "deliveryFee": 49,
+        "discountAmount": 0,
+        "total": 506
+      },
+      "payment": {
+        "method": "cod",
+        "status": "pending"
+      },
+      "status": "placed",
+      "estimatedPrepMins": 25,
+      "timeline": [
+        {
+          "status": "placed",
+          "label": "Order Placed",
+          "timestamp": "2026-12-31T07:32:52.393Z",
+          "note": "Order received by cafe"
+        }
+      ],
+      "email": {
+        "ownerStatus": "failed",
+        "customerStatus": "failed",
+        "attempts": 1,
+        "lastAttemptAt": "2026-12-31T07:32:52.394Z",
+        "lastError": "Owner: Resend API HTTP 403: {\"message\":\"The gmail.com domain is not verified. Please, add and verify your domain on https://resend.com/domains\",\"name\":\"validation_error\",\"statusCode\":403} | Customer: Resend API HTTP 403: {\"message\":\"The gmail.com domain is not verified. Please, add and verify your domain on https://resend.com/domains\",\"name\":\"validation_error\",\"statusCode\":403}"
+      },
+      "createdAt": "2026-12-31T07:32:52.393Z",
+      "updatedAt": "2026-12-31T07:32:52.819Z"
+    },
+    {
+      "id": "BB-261231-3071",
+      "idempotencyKey": "chk-1798702184819-rbaszrdc",
+      "customer": {
+        "name": "Paras Jain",
+        "phone": "346474878098",
+        "email": "parassovitkar2007@gmail.com"
+      },
+      "orderType": "delivery",
+      "deliveryAddress": {
+        "line1": "dftrty",
+        "landmark": "rtyh",
+        "city": "Mumbai",
+        "postalCode": "hyj"
+      },
+      "preferredTime": "As soon as possible (20–30 mins)",
+      "specialInstructions": "hyerthw",
+      "items": [
+        {
+          "productId": "prod-velvet-cappuccino",
+          "name": "Velvet Cappuccino",
+          "category": "Hot Coffee",
+          "imageUrl": "/src/assets/images/product_hot_latte_1798692924533.jpg",
+          "quantity": 4,
+          "unitPrice": 260,
+          "lineTotal": 1040,
+          "customization": {
+            "size": "Medium",
+            "milk": "Whole Milk",
+            "sugar": "Regular",
+            "extraShots": 0,
+            "toppings": []
+          },
+          "customizationSummary": "Medium · Whole Milk · Regular"
+        },
+        {
+          "productId": "prod-caramel-macchiato",
+          "name": "Salted Caramel Macchiato",
+          "category": "Hot Coffee",
+          "imageUrl": "/src/assets/images/product_hot_latte_1798692924533.jpg",
+          "quantity": 1,
+          "unitPrice": 305,
+          "lineTotal": 305,
+          "customization": {
+            "size": "Medium",
+            "temperature": "Hot",
+            "milk": "Whole Milk",
+            "sugar": "Regular",
+            "extraShots": 0,
+            "toppings": []
+          },
+          "customizationSummary": "Medium · Hot · Whole Milk · Regular"
+        },
+        {
+          "productId": "prod-ethiopian-pour-over",
+          "name": "Single-Origin V60 Pour Over",
+          "category": "Specialty Coffee",
+          "imageUrl": "/src/assets/images/product_pour_over_1798692926579.jpg",
+          "quantity": 1,
+          "unitPrice": 335,
+          "lineTotal": 335,
+          "customization": {
+            "size": "Medium",
+            "temperature": "Hot",
+            "sugar": "Regular"
+          },
+          "customizationSummary": "Medium · Hot · Regular"
+        }
+      ],
+      "pricing": {
+        "subtotal": 1680,
+        "taxRate": 5,
+        "taxAmount": 84,
+        "deliveryFee": 0,
+        "discountAmount": 0,
+        "total": 1764
+      },
+      "payment": {
+        "method": "cod",
+        "status": "pending"
+      },
+      "status": "placed",
+      "estimatedPrepMins": 25,
+      "timeline": [
+        {
+          "status": "placed",
+          "label": "Order Placed",
+          "timestamp": "2026-12-31T07:30:44.331Z",
+          "note": "Order received by cafe"
+        }
+      ],
+      "email": {
+        "ownerStatus": "failed",
+        "customerStatus": "failed",
+        "attempts": 1,
+        "lastAttemptAt": "2026-12-31T07:30:44.332Z",
+        "lastError": "Owner: Resend API HTTP 403: {\"message\":\"The gmail.com domain is not verified. Please, add and verify your domain on https://resend.com/domains\",\"name\":\"validation_error\",\"statusCode\":403} | Customer: Resend API HTTP 403: {\"message\":\"The gmail.com domain is not verified. Please, add and verify your domain on https://resend.com/domains\",\"name\":\"validation_error\",\"statusCode\":403}"
+      },
+      "createdAt": "2026-12-31T07:30:44.331Z",
+      "updatedAt": "2026-12-31T07:30:44.901Z"
+    }
+  ],
+  "users": [
+    {
+      "id": "usr-d71344f2726b990b",
+      "name": "fd",
+      "email": "parassovitkar2007@gmail.com",
+      "phone": "1234567890",
+      "passwordHash": "76ba6c13c908ce7c7686b76fa601ccb4:3ee9bf60b0b94c18d8bffa1f07edeb916e4fd91f5f9d1c0cf434014b37ce6099768d716f9c96566e59754d9647df0634964ef7af77f25e456c4df327c946cd06",
+      "addresses": [],
+      "createdAt": "2026-12-31T07:33:19.205Z"
+    }
+  ],
+  "settings": {
+    "cafeName": "BREW & BEAN",
+    "tagline": "Your Daily Dose of Happiness.",
+    "ownerEmail": "psjain17032007@gmail.com",
+    "contactPhone": "+91 98200 41200",
+    "contactEmail": "hello@brewandbean.example",
+    "address": "14 Bandra West Heritage Lane, Pali Hill, Mumbai 400050",
+    "openingHours": "Mon – Sun · 7:30 AM – 10:30 PM",
+    "deliveryFee": 49,
+    "freeDeliveryThreshold": 599,
+    "taxPercent": 5,
+    "minOrderValue": 150,
+    "estimatedPrepMins": 25,
+    "promoBanner": "Complimentary delivery on orders above ₹599 — Use code BREW10 for 10% off.",
+    "instagramHandle": "@brewandbean.roasters"
+  },
+  "newsletter": [],
+  "messages": []
+}

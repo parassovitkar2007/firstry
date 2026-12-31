@@ -1,0 +1,6 @@
+{
+  "name": "BREW & BEAN",
+  "description": "Premium specialty coffee e-commerce storefront with custom ordering, live tracking, email notifications, and an admin management dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
